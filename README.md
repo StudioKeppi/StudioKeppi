@@ -1,3 +1,4 @@
+<p align="center"><img src="https://avatars.githubusercontent.com/u/368084327?v=4" alt="StudioKeppi avatar" width="112" height="112"></p>
 <h1 align="center">STUDIO KEPPI</h1>
 <p align="center"><strong>ARCHITECTURE &nbsp;·&nbsp; DESIGN &nbsp;·&nbsp; TECHNOLOGY</strong></p>
 <p align="center"><a href="#english">English</a> &nbsp;·&nbsp; <a href="#português">Português</a></p>
@@ -42,3 +43,4 @@ Aberto a colaborações, trabalhos e novos projetos.
 
 <p align="center"><a href="https://github.com/StudioKeppi?tab=repositories">Repositories / Repositórios</a> &nbsp;·&nbsp; <a href="https://www.instagram.com/endelkeppi/">Instagram</a></p>
 <p align="center"><sub>Studio Keppi · Brazil · Independent creative practice</sub></p>
+<p align="center"><a href="SIGNATURE.md">Shared project signature / Assinatura dos projetos</a></p>
